@@ -6,16 +6,16 @@
 
 たとえば、友だちのために迷路をつくりたい子がいます。小さなマスを指で押すのは難しくても、スイッチなら押しやすい。どこに道を通すかをその子が決め、試して、つくり直せるように、編集画面を工夫したいと考えています。
 
-## [研究と開発](https://github.com/Hasunoha-Labo/research/blob/main/README.ja.md)
+## 開発中のプロジェクト
 
-四つのプロジェクトはすべて開発中です。それぞれのページに、仕組みの解説と手元で試せるコードを載せています。
+各リポジトリに実装と動かし方を載せています。[短い実験と結果の集計](https://github.com/Hasunoha-Labo/research/blob/main/README.ja.md)からも試せます。
 
 | プロジェクト | 手元で試せること |
 | --- | --- |
-| [goccha-v2](https://github.com/Hasunoha-Labo/research/blob/main/goccha-v2/README.ja.md) | 町の住人の予定を途中で中断し、次の行き先をどう決めるか確かめます。 |
-| [World Studio](https://github.com/Hasunoha-Labo/research/blob/main/world-studio/README.ja.md) | 道をつくり直すと、歩く経路がどう変わるか試せます。goccha-v2の開発に使うこの道具で、初めての人も一緒にゲームをつくれるようにしたいと考えています。 |
-| [FTL-Agent](https://github.com/Hasunoha-Labo/research/blob/main/ftl-agent/README.ja.md) | 強化学習でゲーム内の時間をどう扱うかを調べ、単戦の実験結果を確認できます。 |
-| [Typo IME](https://github.com/Hasunoha-Labo/research/blob/main/typo-ime/README.ja.md) | 日本語キーボードで、打ち間違えても意図した読みになる割合と、正しい入力を変えてしまう割合を計算できます。 |
+| [goccha-v2](https://github.com/Hasunoha-Labo/goccha-v2/blob/main/README.ja.md) | 世界モデルを備えたボクセルシミュレーションアドベンチャーです。町を歩き、住人が予定に沿って行き先を変える仕組みを追えます。 |
+| [World Studio](https://github.com/Hasunoha-Labo/world-studio/blob/main/README.ja.md) | goccha-v2の開発に使うエディタです。建物をつくって友だちに遊んでもらい、歩いた道を見ながらつくり直せます。 |
+| [FTL-Agent](https://github.com/Hasunoha-Labo/ftl-agent/blob/main/README.ja.md) | 強化学習で行動を選ぶモデルを開発しています。ゲームを一時停止したときに、報酬をどう計算するか試せます。 |
+| [Typo IME](https://github.com/Hasunoha-Labo/typo-ime/blob/main/README.ja.md) | 打ち間違えたローマ字から、日本語の候補を出すiPhone用キーボードです。パソコンでも変換を試せます。 |
 
 話す人に合わせた音声モデルや、本人や家族と職員が個別支援計画を立てて見直すためのソフトウェアも構想しています。
 
