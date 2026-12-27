@@ -8,12 +8,16 @@
 
 ## 開発中のプロジェクト
 
-各リポジトリに実装と動かし方を載せています。[短い実験と結果の集計](https://github.com/Hasunoha-Labo/research/blob/main/README.ja.md)からも試せます。
+非公開のリポジトリで開発しているコードの写しを公開しています。各リポジトリに実装と動かし方を載せています。[短い実験と結果の集計](https://github.com/Hasunoha-Labo/research/blob/main/README.ja.md)からも試せます。
+
+| World Studioで描いた道 | ゲームの中の同じ道 |
+| --- | --- |
+| ![町のはずれの家の先に描いた道、松の木、柵](https://raw.githubusercontent.com/Hasunoha-Labo/world-studio/main/docs/images/drawn-in-studio.jpg) | ![描いた道と町の石畳がつながるところに立つ、赤いマントの人](https://raw.githubusercontent.com/Hasunoha-Labo/world-studio/main/docs/images/walked-in-game.jpg) |
 
 | プロジェクト | 手元で試せること |
 | --- | --- |
-| [goccha-v2](https://github.com/Hasunoha-Labo/goccha-v2/blob/main/README.ja.md) | 世界モデルを備えたボクセルシミュレーションアドベンチャーです。町を歩き、住人が予定に沿って行き先を変える仕組みを追えます。 |
-| [World Studio](https://github.com/Hasunoha-Labo/world-studio/blob/main/README.ja.md) | goccha-v2の開発に使うエディタです。建物をつくって友だちに遊んでもらい、歩いた道を見ながらつくり直せます。 |
+| [Goccha（goccha-v2）](https://github.com/Hasunoha-Labo/goccha-v2/blob/main/README.ja.md) | 世界モデルを有するボクセルシミュレーションアドベンチャーです。町を歩き、住人が予定に沿って行き先を変える仕組みを追えます。 |
+| [World Studio](https://github.com/Hasunoha-Labo/world-studio/blob/main/README.ja.md) | Gocchaの開発に使うウェブのエディタです。道を引いたり丘をつくったりして、その土地をゲームの中で歩けます。[体験版](https://github.com/Hasunoha-Labo/world-studio/blob/main/README.ja.md#体験版で遊ぶ)もあります。 |
 | [FTL-Agent](https://github.com/Hasunoha-Labo/ftl-agent/blob/main/README.ja.md) | 強化学習で行動を選ぶモデルを開発しています。ゲームを一時停止したときに、報酬をどう計算するか試せます。 |
 | [Typo IME](https://github.com/Hasunoha-Labo/typo-ime/blob/main/README.ja.md) | 打ち間違えたローマ字から、日本語の候補を出すiPhone用キーボードです。パソコンでも変換を試せます。 |
 
